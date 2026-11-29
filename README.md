@@ -27,10 +27,7 @@
 
 ## GitHub Stats
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PengyuW007&amp;theme=github_dark">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PengyuW007&amp;theme=github" alt="Most used languages across Pengyu Wang's public repositories">
-</picture>
+![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PengyuW007&layout=compact&langs_count=6&theme=dark&hide_border=true)
 
 </td>
 </tr>
