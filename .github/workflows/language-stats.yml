@@ -1,0 +1,39 @@
+name: Update language statistics
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/scripts/language_stats.py'
+      - '.github/workflows/language-stats.yml'
+  schedule:
+    - cron: '23 6 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: language-stats
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Calculate authored language lines
+        env:
+          PERSONAL_LANGUAGE_TOKEN: ${{ secrets.PERSONAL_LANGUAGE_TOKEN }}
+          AREONEDEV_LANGUAGE_TOKEN: ${{ secrets.AREONEDEV_LANGUAGE_TOKEN }}
+        run: python .github/scripts/language_stats.py
+      - name: Publish the card
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/languages.svg
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update language statistics'
+            git push
+          fi
