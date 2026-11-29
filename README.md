@@ -1,8 +1,6 @@
-# Hi there, I'm Pengyu Wang 👋
-
-Full Stack Developer | Geek for Development
-
-Building software that combines business workflows, daily-life applications, and data-driven decision making.
+<table>
+<tr>
+<td valign="top" width="55%">
 
 ## Tech Stack
 
@@ -23,3 +21,17 @@ Building software that combines business workflows, daily-life applications, and
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+</td>
+<td valign="top" width="45%">
+
+## GitHub Stats
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PengyuW007&amp;theme=github_dark">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PengyuW007&amp;theme=github" alt="Most used languages across Pengyu Wang's public repositories">
+</picture>
+
+</td>
+</tr>
+</table>
