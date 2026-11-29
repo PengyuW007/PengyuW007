@@ -33,7 +33,7 @@ Building software that combines business workflows, daily-life applications, and
 
 ## GitHub Stats
 
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PengyuW007&layout=compact&langs_count=6&theme=dark&hide_border=true)
+![Most used languages by authored lines](./assets/languages.svg)
 
 </td>
 </tr>
