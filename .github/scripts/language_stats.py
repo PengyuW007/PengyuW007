@@ -12,14 +12,14 @@ import urllib.request
 LOGIN = "PengyuW007"
 LANGUAGES = {
     ".ts": ("TypeScript", "#3178c6"), ".tsx": ("TypeScript", "#3178c6"),
-    ".js": ("JavaScript", "#f1e05a"), ".jsx": ("JavaScript", "#f1e05a"),
-    ".mjs": ("JavaScript", "#f1e05a"), ".java": ("Java", "#b07219"),
-    ".py": ("Python", "#3572a5"), ".cpp": ("C++", "#f34b7d"),
+    ".js": ("JavaScript", "#a3d94e"), ".jsx": ("JavaScript", "#a3d94e"),
+    ".mjs": ("JavaScript", "#a3d94e"), ".java": ("Java", "#b07219"),
+    ".py": ("Python", "#f4d35e"), ".cpp": ("C++", "#f34b7d"),
     ".cc": ("C++", "#f34b7d"), ".cxx": ("C++", "#f34b7d"),
     ".hpp": ("C++", "#f34b7d"), ".h": ("C/C++ headers", "#a6a6a6"),
-    ".c": ("C", "#555555"), ".css": ("CSS", "#a371f7"),
+    ".c": ("C", "#555555"), ".css": ("CSS", "#39c5bb"),
     ".scss": ("SCSS", "#c6538c"), ".html": ("HTML", "#e34c26"),
-    ".sql": ("SQL", "#e38c00"), ".swift": ("Swift", "#f05138"),
+    ".sql": ("SQL", "#e38c00"), ".swift": ("Swift", "#b68aff"),
     ".kt": ("Kotlin", "#a97bff"), ".kts": ("Kotlin", "#a97bff"),
     ".go": ("Go", "#00add8"), ".rs": ("Rust", "#dea584"),
     ".sh": ("Shell", "#89e051"), ".m": ("MATLAB/Objective-C", "#e16737"),
@@ -97,6 +97,9 @@ def render(total):
         raise RuntimeError("No attributed code lines found")
     # Percentages describe all recognized languages, including those outside the top six.
     denominator = sum(total.values())
+    for name in ("CSS", "SQL"):
+        count = sum(value for (language, _), value in total.items() if language == name)
+        print(f"{name}: {count} lines ({count / denominator * 100:.2f}%)", flush=True)
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="400" height="210" viewBox="0 0 400 210" role="img" aria-label="Languages by authored lines">',
              '<rect width="400" height="210" rx="8" fill="#151515"/>',
              '<text x="24" y="38" fill="#f0f0f0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">Most Used Languages</text>']
