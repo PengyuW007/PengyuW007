@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="210" viewBox="0 0 400 210" role="img" aria-label="Languages by authored lines">
 <rect width="400" height="210" rx="8" fill="#151515"/>
 <text x="24" y="38" fill="#f0f0f0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">Most Used Languages</text>
-<rect x="24.00" y="58" width="94.41" height="9" fill="#3178c6"/>
-<rect x="118.41" y="58" width="59.33" height="9" fill="#a3d94e"/>
-<rect x="177.74" y="58" width="56.83" height="9" fill="#b07219"/>
-<rect x="234.57" y="58" width="45.47" height="9" fill="#b68aff"/>
-<rect x="280.04" y="58" width="40.59" height="9" fill="#f4d35e"/>
-<rect x="320.63" y="58" width="17.86" height="9" fill="#e34c26"/>
-<circle cx="29" cy="95" r="5" fill="#3178c6"/><text x="41" y="99" fill="#c9c9c9" font-family="Arial,sans-serif" font-size="12">TypeScript 26.82%</text>
-<circle cx="29" cy="125" r="5" fill="#a3d94e"/><text x="41" y="129" fill="#c9c9c9" font-family="Arial,sans-serif" font-size="12">JavaScript 16.85%</text>
-<circle cx="29" cy="155" r="5" fill="#b07219"/><text x="41" y="159" fill="#c9c9c9" font-family="Arial,sans-serif" font-size="12">Java 16.15%</text>
-<circle cx="209" cy="95" r="5" fill="#b68aff"/><text x="221" y="99" fill="#c9c9c9" font-family="Arial,sans-serif" font-size="12">Swift 12.92%</text>
-<circle cx="209" cy="125" r="5" fill="#f4d35e"/><text x="221" y="129" fill="#c9c9c9" font-family="Arial,sans-serif" font-size="12">Python 11.53%</text>
-<circle cx="209" cy="155" r="5" fill="#e34c26"/><text x="221" y="159" fill="#c9c9c9" font-family="Arial,sans-serif" font-size="12">HTML 5.07%</text>
+<rect x="24.00" y="58" width="96.54" height="9" fill="#3178c6"/>
+<rect x="120.54" y="58" width="61.47" height="9" fill="#a3d94e"/>
+<rect x="182.00" y="58" width="55.60" height="9" fill="#b07219"/>
+<rect x="237.60" y="58" width="44.48" height="9" fill="#b68aff"/>
+<rect x="282.08" y="58" width="39.71" height="9" fill="#f4d35e"/>
+<rect x="321.79" y="58" width="17.47" height="9" fill="#e34c26"/>
+<circle cx="29" cy="95" r="5" fill="#3178c6"/><text x="41" y="99" fill="#c9c9c9" font-family="Arial,sans-serif" font-size="12">TypeScript 27.42%</text>
+<circle cx="29" cy="125" r="5" fill="#a3d94e"/><text x="41" y="129" fill="#c9c9c9" font-family="Arial,sans-serif" font-size="12">JavaScript 17.46%</text>
+<circle cx="29" cy="155" r="5" fill="#b07219"/><text x="41" y="159" fill="#c9c9c9" font-family="Arial,sans-serif" font-size="12">Java 15.79%</text>
+<circle cx="209" cy="95" r="5" fill="#b68aff"/><text x="221" y="99" fill="#c9c9c9" font-family="Arial,sans-serif" font-size="12">Swift 12.64%</text>
+<circle cx="209" cy="125" r="5" fill="#f4d35e"/><text x="221" y="129" fill="#c9c9c9" font-family="Arial,sans-serif" font-size="12">Python 11.28%</text>
+<circle cx="209" cy="155" r="5" fill="#e34c26"/><text x="221" y="159" fill="#c9c9c9" font-family="Arial,sans-serif" font-size="12">HTML 4.96%</text>
 <text x="24" y="196" fill="#999" font-family="Arial,sans-serif" font-size="10">Your attributed nonblank lines on default branches</text></svg>
